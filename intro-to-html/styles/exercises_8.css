@@ -1,0 +1,103 @@
+/*  8a  */
+.mail-form {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+/*  8b  */
+
+.b {
+  width: 200px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/*  8c  */
+
+.google-logo {
+  width: 300px;
+  display: block;
+  margin: 20px auto;
+}
+
+.google-search {
+  font-size: 16px;
+  width: 600px;
+  padding: 12px 15px;
+  display: block;
+  margin: auto;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px rgb(200, 200, 200);
+}
+
+/*  8d  */
+
+.name,
+.mail,
+.sign {
+  font-size: 16px;
+  padding: 12px;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 8px;
+  border-color: rgb(165, 165, 165);
+  margin: 5px 0px;
+}
+
+.name {
+  width: 125px;
+}
+
+.mail {
+  display: block;
+  width: 280px;
+}
+
+.sign {
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  background-color: dodgerblue;
+  border: none;
+  border-radius: 6px;
+  width: 305px;
+  cursor: pointer;
+}
+
+/*  8e  */
+
+.title {
+  font-family: Arial;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.uber-input {
+  display: block;
+  font-size: 15px;
+  padding: 18px 22px;
+  border: none;
+  background-color: rgb(234, 234, 234);
+  border-radius: 3px;
+  margin: 10px 0px;
+  width: 350px;
+}
+
+.request,
+.schedule {
+  border: none;
+  padding: 15px 25px;
+  margin: 20px 0px;
+  cursor: pointer;
+}
+
+.request {
+  color: white;
+  background-color: black;
+}
+
+.schedule {
+  margin-left: 20px;
+}

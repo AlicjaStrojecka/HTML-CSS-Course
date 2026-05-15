@@ -1,0 +1,54 @@
+.link {
+  color: rgb(0, 113, 133);
+  cursor: pointer;
+}
+
+.link:hover {
+  color: orange;
+}
+
+.name {
+  font-size: x-large;
+  font-weight: bold;
+}
+
+.stock {
+  color: rgb(0, 118, 0);
+  font-weight: bold;
+}
+
+.add {
+  background-color: rgb(255, 216, 20);
+  height: 30px;
+  width: 120px;
+  border: none;
+  border-radius: 15px;
+  margin-right: 4px;
+  cursor: pointer;
+}
+
+.add:hover {
+  background: rgb(242, 188, 12);
+}
+
+.add:active {
+  opacity: 0.6;
+}
+
+.buy {
+  background-color: rgb(255, 164, 28);
+  height: 30px;
+  width: 120px;
+  border: none;
+  border-radius: 15px;
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+.buy:hover {
+  background: rgb(233, 139, 7);
+}
+
+.buy:active {
+  opacity: 0.6;
+}

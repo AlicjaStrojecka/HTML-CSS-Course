@@ -1,0 +1,116 @@
+/*  7a  */
+
+.a {
+  width: 200px;
+  border-radius: 10px;
+}
+
+  /*  7b  */
+
+.b {
+  width: 137.5px;
+  height: 137.5px;
+  object-fit: cover;
+  object-position: center;
+}
+
+  /*  7c  */
+
+.c {
+  width: 137.5px;
+  height: 137.5px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 100px;
+}
+
+  /*  7d  */
+
+.d {
+  font-size: 16px;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-width: 1px;
+  border-color: rgb(200, 200, 200);
+  border-style: solid;
+  border-radius: 8px;
+}
+
+/*  7e  */
+
+.e {
+  font-size: 16px;
+  width: 500px;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px rgb(200, 200, 200);
+}
+
+/*  7f  */
+
+p {
+  font-family: Arial;
+  margin-bottom: 0px;
+  color: rgb(99, 99, 99);
+}
+
+.mail {
+  margin-top: 8px;
+  height: 30px;
+  width: 393px;
+  border-width: 2px;
+  border-style: solid;
+  border-radius: 4px;
+  font-size: 18px;
+}
+
+.text {
+  margin: 20px 0;
+}
+
+.agree {
+  width: 400px;
+  font-size: 20px;
+  padding: 12px 20px;
+  background-color:rgb(19, 117, 216);
+  color: white;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+/*  7g  */
+
+.twt-img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 40px;
+  vertical-align: middle
+}
+
+.twt-input {
+  border: none;
+  font-size: 16px;
+  margin: 0px 100px 0px 6px;
+  vertical-align: middle;
+}
+
+.twt-button {
+  background-color: dodgerblue;
+  border: none;
+  border-radius: 20px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 7px 16px;
+}
+
+
+
+
+
+
+

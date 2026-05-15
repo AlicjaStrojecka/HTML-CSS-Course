@@ -1,0 +1,87 @@
+p {
+  font-family: Arial;
+  margin-bottom: 0px;
+}
+
+/*  5e  */
+
+.e {
+  text-align: center;
+  font-weight: bold;
+}
+
+.new {
+  color: orange;
+}
+
+.product {
+  margin-top: 7px;
+  font-size: 24px;
+}
+
+.catchphrase {
+  margin-top: 2px;
+  font-size: 43px;
+}
+
+.price {
+  color: grey;
+  font-weight: lighter;
+}
+
+.buy {
+  display: block;
+  margin: 15px auto;
+  font-weight: bold;
+  color: white;
+  background-color: dodgerblue;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 16px;
+}
+
+/*  5f  */
+
+.wallet {
+  font-size: 32px;
+}
+
+.currency {
+  font-size: 16px;
+  color: grey;
+}
+
+.income {
+  margin-top: 7px;
+  color: green;
+}
+
+.after {
+  color: grey;
+  margin-top: 12px;
+}
+
+.loss {
+  color: firebrick;
+}
+
+/*  5g  */
+
+.username {
+  font-weight: bold;
+}
+
+.user {
+  font-weight: lighter;
+  color: grey;
+}
+
+.message{
+  margin-top: 5px;
+  width: 550px;
+  line-height: 25px;
+}
+
+.tag {
+  color:rgb(0, 181, 209)
+}

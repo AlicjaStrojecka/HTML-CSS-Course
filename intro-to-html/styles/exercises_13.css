@@ -1,0 +1,185 @@
+/*  13a  */
+.a {
+  display: flex;
+  flex-direction: row;
+  height: 50px;
+}
+
+.column-1-a {
+  background-color: lightpink;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.column-2-a {
+  background-color: lightblue;
+  width: 200px;
+}
+
+.black {
+  background-color: black;
+  color: white;
+}
+
+/*  13b  */
+.b {
+  display: flex;
+  flex-direction: row;
+  height: 50px;
+}
+
+.column-1-b {
+  background-color: lightpink;
+  width: 100px;
+}
+
+.column-2-b {
+  background-color: lightblue;
+  width: 200px;
+}
+
+.row2 {
+  display: flex;
+  justify-content: space-between;
+}
+
+/*  13d  */
+
+.d {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  box-shadow: 0px 0px 10px gray;
+  padding: 10px 15px;
+  border-radius: 4px;
+  width: 400px;
+}
+
+div {
+  font-family: Arial;
+}
+
+.all-inboxes {
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.email {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sender-picture {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 25px;
+  margin-right: 10px;
+}
+
+.email-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.email-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sender-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.send-time {
+  font-size: 14px;
+  color: gray;
+}
+
+.subject {
+  font-weight: bold;
+  margin-top: 3px;
+  margin-bottom: 5px;
+}
+
+.message {
+  color: gray;
+}
+
+/*  13g  */
+
+.g {
+  display: flex;
+  width: 420px;
+}
+
+.post-container {
+  flex: 1;
+}
+
+.profile-picture {
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+  margin: 0px 10px;
+  border-radius: 30px;
+}
+
+.profile-name {
+  display: flex;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.username {
+  margin-left: 5px;
+  color: gray;
+  font-weight: lighter;
+}
+
+.post-content {
+  line-height: 20px;
+  margin-bottom: 15px;
+}
+
+.attachment {
+  display: flex;
+  border-style: solid;
+  align-items: center;
+  border-color: rgb(209, 209, 209);
+  border-width: 1px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.attachment-picture {
+  height: 100px;
+  width: 100px;
+  background-color: rgb(209, 209, 209);
+}
+
+.attachment-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0px 10px;
+}
+
+.attachment-link {
+  color: gray;
+  line-height: 20px;
+  margin-bottom: 3px;
+}
+
+.attachment-title {
+  line-height: 22px;
+}
+

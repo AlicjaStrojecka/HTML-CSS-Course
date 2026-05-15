@@ -1,0 +1,121 @@
+button {
+    margin-left: 3px;
+    margin-right: 3px;
+    cursor: pointer;
+  }
+
+/* -- 3a -- */
+
+.uber {
+  background-color: black;
+  color: white;
+  height: 36px;
+  width: 120px;
+  border: none;
+  transition: opacity 0.2s;
+}
+
+.uber:hover {
+  opacity: 0.7;
+}
+
+/* -- 3b -- */
+
+.amazon {
+  background-color: rgb(255, 216, 20);
+  height: 36px;
+  width: 200px;
+  border: none;
+  border-radius: 18px;
+}
+
+.amazon:hover {
+  background-color: rgb(255, 204, 20);
+}
+
+/* -- 3c -- */
+
+.github {
+  background-color: rgb(46, 164, 79);
+  color: white;
+  border: none;
+  height: 36px;
+  width: 90px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: box-shadow 0.3s
+}
+
+.github:hover {
+  box-shadow: 0 0 10px black;
+}
+
+/* -- 3d -- */
+
+.bootstrap-start {
+  background-color: rgb(121, 82, 179);
+  font-weight: bold;
+  color: white;
+  height: 40px;
+  width: 120px;
+  border: none;
+  border-radius: 3px;
+  transition: background-color 0.3s;
+}
+
+.bootstrap-start:hover {
+  background-color: rgb(73, 46, 112);
+}
+
+.bootstrap-download {
+  background-color: white;
+  font-weight: bold;
+  color: rgb(108, 117, 125);
+  height: 40px;
+  width: 120px;
+  border-width: 1px;
+  border-color: rgb(108, 117, 125);
+  border-style: solid;
+  border-radius: 3px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.bootstrap-download:hover {
+  background-color: rgb(108, 117, 125);
+  color: white;
+}
+
+/* -- 3e -- */
+
+.linkedin-apply {
+  background-color: rgb(10,102,194);
+  color: white;
+  height: 36px;
+  width: 220px;
+  border: none;
+  font-weight: bold;
+  border-radius: 18px;
+  transition: background-color 0.2s;
+}
+
+.linkedin-apply:hover {
+  background-color: rgb(2, 49, 96);
+}
+
+.linkedin-save {
+  background-color: white;
+  color: rgb(10,102,194);
+  height: 36px;
+  width: 80px;
+  border-width: 1px;
+  border-color: rgb(10,102,194);
+  font-weight: bold;
+  border-style: solid;
+  border-radius: 18px;
+  transition: background-color 0.2s;
+}
+
+.linkedin-save:hover {
+  border-width: 2px;
+  background-color: rgb(211, 232, 254);
+}
